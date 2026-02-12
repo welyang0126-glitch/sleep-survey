@@ -93,16 +93,16 @@ const Button = ({
 
 const TimePicker = ({ value, onChange, label }: { value: string, onChange: (v: string) => void, label: string }) => {
   return (
-    <div className="flex flex-col items-center gap-4">
-      <span className="text-zinc-400 text-sm font-medium tracking-widest uppercase">{label}</span>
-      <div className="relative group">
+    <div className="flex flex-col items-center gap-4 w-full">
+      <span className="text-zinc-400 text-xs sm:text-sm font-medium tracking-widest uppercase">{label}</span>
+      <div className="relative group w-full flex justify-center">
         <input
           type="time"
           value={value}
           onChange={(e) => onChange(e.target.value)}
-          className="text-6xl font-light tracking-tighter text-brand-black bg-transparent border-none focus:ring-0 cursor-pointer appearance-none"
+          className="text-5xl sm:text-6xl font-light tracking-tighter text-brand-black bg-transparent border-none focus:ring-0 cursor-pointer appearance-none text-center"
         />
-        <div className="absolute -bottom-2 left-0 w-full h-0.5 bg-brand-pink scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-center" />
+        <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-2/3 h-0.5 bg-brand-pink scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-center" />
       </div>
     </div>
   );
@@ -192,7 +192,7 @@ export default function SurveyPage() {
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, y: -20, filter: "blur(10px)" }}
             transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-            className="flex-1 w-full flex flex-col items-center justify-center px-10 text-center"
+            className="flex-1 w-full max-w-md mx-auto flex flex-col items-center justify-center px-6 sm:px-10 text-center"
           >
             <motion.div
               initial={{ rotate: -10, opacity: 0 }}
@@ -224,7 +224,7 @@ export default function SurveyPage() {
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: -50 }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="flex-1 w-full flex flex-col items-center py-20 px-8"
+            className="flex-1 w-full max-w-md mx-auto flex flex-col items-center py-12 sm:py-20 px-6 sm:px-8"
           >
             <header className="mb-16 text-center">
               <span className="text-brand-pink font-bold tracking-[0.2em] text-sm mb-4 block opacity-50 uppercase">01 / Rhythm</span>
@@ -314,7 +314,7 @@ export default function SurveyPage() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0, scale: 0.9 }}
-            className="flex-1 w-full flex flex-col items-center py-20 px-8"
+            className="flex-1 w-full max-w-md mx-auto flex flex-col items-center py-12 sm:py-20 px-6 sm:px-8"
           >
             <header className="mb-14 text-center">
               <span className="text-brand-pink font-bold tracking-[0.2em] text-sm mb-4 block opacity-50 uppercase">02 / Deep Symptoms</span>
@@ -425,7 +425,7 @@ export default function SurveyPage() {
             initial={{ opacity: 0, scale: 1.1 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0 }}
-            className="flex-1 w-full flex flex-col items-center py-20 px-8 overflow-y-auto no-scrollbar"
+            className="flex-1 w-full max-w-md mx-auto flex flex-col items-center py-12 sm:py-20 px-6 sm:px-8 overflow-y-auto no-scrollbar"
           >
             <header className="mb-14 text-center flex-shrink-0">
               <span className="text-brand-pink font-bold tracking-[0.2em] text-sm mb-4 block opacity-50 uppercase">03 / State</span>
@@ -506,7 +506,7 @@ export default function SurveyPage() {
             initial={{ opacity: 0, y: 100 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
-            className="flex-1 w-full flex flex-col items-center justify-center px-10 text-center"
+            className="flex-1 w-full max-w-md mx-auto flex flex-col items-center justify-center px-6 sm:px-10 text-center"
           >
             <div className="relative mb-16">
               <motion.div
